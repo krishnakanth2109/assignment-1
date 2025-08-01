@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fundraising Intern Portal</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Fundraising Intern Portal</h1>
+            <nav>
+                <button id="dashboardBtn" class="active">Dashboard</button>
+                <button id="leaderboardBtn">Leaderboard</button>
+                <button id="logoutBtn">Logout</button>
+            </nav>
+        </header>
+
+        <main>
+            <div id="dashboardContent">
+                <div class="profile-card">
+                    <h2>Welcome, <span id="userName"></span>!</h2>
+                    <p>Your Referral Code: <strong id="referralCode"></strong></p>
+                    <div class="metric">
+                        <h3>Total Raised</h3>
+                        <p class="amount">$<span id="amountRaised"></span></p>
+                    </div>
+                </div>
+
+                <div class="rewards-section">
+                    <h3>Your Rewards</h3>
+                    <ul id="rewardsList"></ul>
+                </div>
+            </div>
+
+            <div id="leaderboardContent" style="display: none;">
+                <h2>Top Fundraisers</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Rank</th>
+                            <th>Name</th>
+                            <th>Amount Raised</th>
+                        </tr>
+                    </thead>
+                    <tbody id="leaderboardTable">
+                    </tbody>
+                </table>
+            </div>
+        </main>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>
